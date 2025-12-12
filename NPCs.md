@@ -1,0 +1,1 @@
+Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs festhalten.
