@@ -5,6 +5,7 @@
 - [Assets auf icht.io](https://itch.io/game-assets)
 - [opengamearts.org](https://opengameart.org/)
 - [kenny.nl](https://kenney.nl/assets)
+- [Piskel](https://www.piskelapp.com/) Piskel is a free online editor for animated sprites & pixel art
 # Seiten von Herrn Hacker
 - [ezsh.info](https://ezsh.info/category/hacker-space) 
 - [Hacker-Space-Wiki](https://wiki.ezsh.info/doku.php?id=godot:home)
