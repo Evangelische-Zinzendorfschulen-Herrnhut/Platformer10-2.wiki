@@ -13,3 +13,4 @@
 - [Platformer Ideen-Mindmap](https://mind42.com/mindmap/97f105be-0418-4756-9835-67d32242d822)
 ## Github 
 - [Doku](https://docs.github.com/de)
+- [Grundlegende Schreib- und Formatierungssyntax](https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
