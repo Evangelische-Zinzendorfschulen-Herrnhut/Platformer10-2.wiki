@@ -7,6 +7,6 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
 - 12.12.2025: Grafik mit Piskel erstellt
 - 9.1.2026: 
    - Link für das Dialogtool: https://github.com/CakeVR/dialogic
-   - Link für das Dialogtutorial: https://www.youtube.com/watch?v=7PuPU0Mrl_g
+   - Link für das Dialogtutorial: https://www.youtube.com/watch?v=Tmy1tzhDLI4
 
 # weitere NPCs oder Enemies
