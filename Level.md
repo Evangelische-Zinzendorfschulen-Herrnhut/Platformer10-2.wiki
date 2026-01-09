@@ -1,3 +1,5 @@
+_Rosa, Nathanael, [Valesca]_
+
 ## Level Assets:
 
 Als erstes verschiedene Tilesets angeschaut und potentielle festgehalten.
@@ -13,7 +15,7 @@ https://kenney.nl/assets/new-platformer-pack
 https://kenney.nl/assets/platformer-art-deluxe
 
 
-**entgültiges Tileset:**
+**Entgültiges Tileset (9.1.2026):**
 
 https://cainos.itch.io/pixel-art-platformer-village-props  
 _(Anm.: Die Gegenstände werden vermutlich nicht alle benötigt, aber ein paar Bäume, Blumen, Zäune und Vogelscheuchen sind ja ab und zu ganz nett. Und es gibt z.B. Schilder und animierte Schatztruhen.
@@ -24,4 +26,5 @@ Außerdem müsste es von den Farben und der Pixel-Auflösung einigermaßen zu de
 
 ---
 
-**Jetzt noch benötigt:** Himmel-Assets für den Hintergrund (diesen am besten mit Parallax-Effekt.)
+**Jetzt noch benötigt:**  
+Himmel-Assets für den Hintergrund (diesen am besten mit Parallax-Effekt.)
