@@ -5,7 +5,8 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
 
 # NPC - der Anleiter
 - 12.12.2025: Grafik mit Piskel erstellt
-- 9.1.2026: 
+- 9.1.2026:
+   - Tutorial für den Dialog rausgesucht, Dialogtool für godot heruntergeladen 
    - Link für das Dialogtool: https://github.com/CakeVR/dialogic
    - Link für das Dialogtutorial: https://www.youtube.com/watch?v=Tmy1tzhDLl4
 
