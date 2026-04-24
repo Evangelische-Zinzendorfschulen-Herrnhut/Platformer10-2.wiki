@@ -9,5 +9,6 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
    - Tutorial für den Dialog rausgesucht, Dialogtool für godot heruntergeladen 
    - Link für das Dialogtool: https://github.com/CakeVR/dialogic
    - Link für das Dialogtutorial: https://www.youtube.com/watch?v=Tmy1tzhDLl4
+- 24.4.2026: Grafik mit Animation versehen
 
 # weitere NPCs oder Enemies
