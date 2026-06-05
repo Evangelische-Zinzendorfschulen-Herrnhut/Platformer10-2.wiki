@@ -10,8 +10,8 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
    - Link für das Dialogtool: https://github.com/CakeVR/dialogic
    - Link für das Dialogtutorial: https://www.youtube.com/watch?v=Tmy1tzhDLl4
 - 24.4.2026: Grafik mit Animation versehen
-— 5.6.2026:
-   — Dateien auf das richtige Laufwerk geladen
-   — Einen provisorischen Begrüßungsdialog angelegt
+- 5.6.2026:
+   - Dateien auf das richtige Laufwerk geladen
+   - Einen provisorischen Begrüßungsdialog angelegt, mithilfe des Dialogtutorial
 
 # weitere NPCs oder Enemies
