@@ -1,6 +1,47 @@
 Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs festhalten.
 
-# Companion - der treue Begleiter
+# Companion - der treue Begleiter (Alina und Leon)
+
+### Ziel
+* Wir hatten das Ziel einen Begleiter, mit eigenem Pixel - Art - Design, zu programmieren der dem Spieler folgt.
+
+### Prozess 
+* Wir haben Nodes und Szenen für den Begleiter erstellt (Godot).
+* Dann haben wir den Begleiter durch das Script animiert/ programmiert.
+* Wir haben das Design des Begleiters auf Piskel erstellt und dann in Godot importiert.
+
+### Ergebnis/ Fähigkeiten des Begleiters 
+* Der Begleiter/ Adler fliegt dauerhaft über dem Spieler mit.
+* Er bleibt immer auf der selben Höhe über dem Spieler.
+Er reagiert wenn der Spieler die Richtung wechselt und dreht sich um.
+* Der Begleiter hat ein selbst gestaltetes Pixel - Art - Design.
+
+### Reflexion/ Fazit
+#### +
+* Es waren sehr interessante Themen und Einblicke in die Spielentwicklung.
+* Es hat Spaß gemacht zu sehen wie das Script immer länger wurde.
+* Es war ein großes Erfolgserlebnis als der Begleiter dem Spieler endlich gefolgt ist.
+* Wir sind soweit fertig und es war gut schaffbar.
+
+####-
+* Am Anfang war die eigene Einarbeitung schwer, da wir nur wenig Erfahrung hatten.
+* Außerdem muss man beim programmieren auf vieles achten, da schon ein fehlendes Zeichen im Script zu einem Problem führen kann.
+
+### Links/ Quellen:
+* pathfinding for companions 
+*** https://www.youtube.com/watch?v=zpV698Wju4U
+* NPC folgt dem Spieler
+*** https://www.youtube.com/watch?v=qg2kzZVe2RI
+* offizielle Godot Dokumentation
+*** https://docs.godotengine.org/
+
+* Piskel
+*** https://www.piskelapp.com/
+
+### Ablauf
+*
+
+
 
 
 # NPC - der Anleiter
