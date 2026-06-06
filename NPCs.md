@@ -36,7 +36,7 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
   * https://docs.godotengine.org/
 
 * Piskel
-*** https://www.piskelapp.com/
+  * https://www.piskelapp.com/
 
 ### Ablauf
 * 12.12.2025: 
