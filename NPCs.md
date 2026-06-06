@@ -13,7 +13,7 @@ Hier könnt ihr Infos zum Companion (treue Begleiter), Enemies und sonstige NPCs
 ### Ergebnis/ Fähigkeiten des Begleiters 
 * Der Begleiter/ Adler fliegt dauerhaft über dem Spieler mit.
 * Er bleibt immer auf der selben Höhe über dem Spieler.
-Er reagiert wenn der Spieler die Richtung wechselt und dreht sich um.
+* Er reagiert wenn der Spieler die Richtung wechselt und dreht sich um.
 * Der Begleiter hat ein selbst gestaltetes Pixel - Art - Design.
 
 ### Reflexion/ Fazit
@@ -40,15 +40,15 @@ Er reagiert wenn der Spieler die Richtung wechselt und dreht sich um.
 
 ### Ablauf
 * 12.12.2025: 
-*** Pathfinding for companions: https://youtu.be/zpV698Wju4U
+* Pathfinding for companions: https://youtu.be/zpV698Wju4U
 * 09.01.2026: 
-***angefangen ein Script für den Companion/ Begleiter zu erstellen/ programmieren
+* angefangen ein Script für den Companion/ Begleiter zu erstellen/ programmieren
 * 24.04.2026: 
-***weiter programmiert und Fehler behoben
+* weiter programmiert und Fehler behoben
 * 22.05.2026: 
-*** angefangen den Begleiter ins Spiel zu integrieren und zu animieren
+* angefangen den Begleiter ins Spiel zu integrieren und zu animieren
 * 05.06.2026:
-*** Begleiter zu Ende programmiert und in das Spiel integriert
+* Begleiter zu Ende programmiert und in das Spiel integriert
 
 
 
