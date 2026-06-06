@@ -23,17 +23,17 @@ Er reagiert wenn der Spieler die Richtung wechselt und dreht sich um.
 * Es war ein großes Erfolgserlebnis als der Begleiter dem Spieler endlich gefolgt ist.
 * Wir sind soweit fertig und es war gut schaffbar.
 
-####-
+#### -
 * Am Anfang war die eigene Einarbeitung schwer, da wir nur wenig Erfahrung hatten.
 * Außerdem muss man beim programmieren auf vieles achten, da schon ein fehlendes Zeichen im Script zu einem Problem führen kann.
 
 ### Links/ Quellen:
 * pathfinding for companions 
-*** https://www.youtube.com/watch?v=zpV698Wju4U
+* https://www.youtube.com/watch?v=zpV698Wju4U
 * NPC folgt dem Spieler
-*** https://www.youtube.com/watch?v=qg2kzZVe2RI
+* https://www.youtube.com/watch?v=qg2kzZVe2RI
 * offizielle Godot Dokumentation
-*** https://docs.godotengine.org/
+* https://docs.godotengine.org/
 
 * Piskel
 *** https://www.piskelapp.com/
